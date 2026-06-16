@@ -1,0 +1,42 @@
+{
+  "name": "שאבעס רנט",
+  "short_name": "שאבעס רנט",
+  "description": "מצא דירות לשבת וחג בקלות עם שאבעס רנט - הפלטפורמה המובילה להשכרת דירות לשבתות וחגים",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#22c55e",
+  "background_color": "#ffffff",
+  "scope": "/",
+  "categories": [
+    "lifestyle",
+    "travel"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "חפש דירות",
+      "short_name": "חיפוש",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
